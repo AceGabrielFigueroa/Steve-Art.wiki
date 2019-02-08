@@ -1,1 +1,1 @@
-todo
+Color table is hardcoded for location
